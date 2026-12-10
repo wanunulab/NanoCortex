@@ -120,14 +120,23 @@ If the command returns the Modkit help information without error, your installat
 
 > **Note:** If network restrictions or dependency-related issues are encountered during local Singularity image construction (e.g., failed `apt-get` installation, unavailable external repositories, or HPC-specific environment conflicts).
 
-### Step 5: start to use NanoCortex
+### Step 5: Start to use NanoCortex
 
 ```bash
 cd NanoCortex
-adk web --host 0.0.0.0 --port 8000
+
+# Recommended: local access only
+adk web --host 127.0.0.1 --port 8000
+
+# Alternative: remote access in a trusted network
+# adk web --host 0.0.0.0 --port 8000
 ```
-And open http://localhost:8000 directly. Then choose ``ont_plus`` folder in top left corner.
-Now you can start to use NanoCortex!
+
+Open http://localhost:8000 in your browser and select the `ont_plus` folder in the upper-left corner.
+
+Now you can start using NanoCortex!
+
+> **Security Note:** Run NanoCortex in a trusted environment, review agent-generated commands before execution, and avoid exposing the ADK web server to the public internet.
 
 
 ## Quick start
