@@ -69,7 +69,7 @@ The following table summarizes external tools and resources integrated in NanoCo
 For reproducibility and compatibility, we recommend creating a dedicated Conda environment for NanoCortex and its dependencies. To install the core Google ADK component, please refer to the official Conda-Forge feedstock: [google-adk-feedstock](https://github.com/conda-forge/google-adk-feedstock).
 
 ```bash
-conda create -n adk_env
+conda create -n adk_env python=3.12 -y
 conda activate adk_env
 pip install \
     google-adk==1.22.1 \
