@@ -15,7 +15,6 @@ We welcome contributions from the community and hope NanoCortex will serve as a 
 
 
 [![Preprint](https://img.shields.io/badge/Preprint-bioRxiv-orange?logo=googlescholar)](https://www.biorxiv.org/)
-[![Documentation](https://img.shields.io/badge/docs-available-brightgreen?logo=readthedocs)](https://your-docs-link)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.9-blue.svg?logo=python)](https://www.python.org/downloads/release/python-390/)
 [![Agent](https://img.shields.io/badge/Agent-geminiadk-blueviolet?logo=google)](https://ai.google.dev/)
@@ -86,7 +85,7 @@ Certain key functionalities within NanoCortex require authenticated access to Go
 2. Set up a new project as needed, and enable the relevant services (for example, Vertex AI and ADK).
 3. Generate your API key by following the instructions at [Google Cloud Console – API Credentials](https://console.cloud.google.com/apis/credentials).
 4. Refer to the official Google tutorial for detailed, step-by-step guidance on agent workforce configuration: [Build Your First ADK Agent Workforce](https://cloud.google.com/blog/topics/developers-practitioners/build-your-first-adk-agent-workforce). Additional helpful documentation can be found at [AISTUDIO](https://aistudio.google.com/).
-5. Store your API key securely on your local machine. And please put the API key into nano_plus/.env
+5. Store your API key securely on your local machine. And please put the API key into ont_plus/.env
 
 > **Critical:** Your API key is private and should be treated as a sensitive credential. Never expose, publish, or upload your key in any public repository or third-party service.
 
@@ -124,10 +123,10 @@ If the command returns the Modkit help information without error, your installat
 ### Step 5: start to use NanoCortex
 
 ```bash
-cd ../nanoporePlus
+cd NanoCortex
 adk web --host 0.0.0.0 --port 8000
 ```
-And open http://localhost:8000 directly. Then choose ``nano_plus`` folder in top left corner.
+And open http://localhost:8000 directly. Then choose ``ont_plus`` folder in top left corner.
 Now you can start to use NanoCortex!
 
 
@@ -161,11 +160,12 @@ BibTeX:
 
 ```bibtex
 @article{nanocortex2026,
-  title   = {[NanoCortex: A Unified Agentic System for Nanopore Sequencing Analysis]},
-  author  = {[Qini Xia, Ziyuan Wang, Mina Shokoufandeh, Sara H. Rouhanifard, Meni Wanunu]},
-  journal = {[bioarXiv]},
+  title   = {NanoCortex: A Unified Agentic System for Nanopore Sequencing Analysis},
+  author  = {Xia, Qini and Wang, Ziyuan and Shokoufandeh, Mina and Rouhanifard, Sara H. and Wanunu, Meni},
+  journal = {bioRxiv},
   year    = {2026},
-  doi     = {[[DOI](https://doi.org/10.64898/2026.05.19.726254]}
+  doi     = {10.64898/2026.05.19.726254},
+  url     = {https://doi.org/10.64898/2026.05.19.726254}
 }
 ```
 our paper link is in: https://www.biorxiv.org/content/10.64898/2026.05.19.726254v1
@@ -183,4 +183,4 @@ MIT License — see [LICENSE](LICENSE.txt) for details.
 <!-- Corresponding author email or issue tracker for software questions. -->
 
 - **Issues:** _[GitHub Issues or contact qinixia77@gmail.com or princeyuansql@gmail.com]_  
-- **Correspondence:** _[Meini Wanunu & Sara H. Rouhanifard, Northeastern University, wanunu@neu.edu or s.rouhanifard@northeastern.edu]_
+- **Correspondence:** _[Meni Wanunu & Sara H. Rouhanifard, Northeastern University, wanunu@neu.edu or s.rouhanifard@northeastern.edu]_
