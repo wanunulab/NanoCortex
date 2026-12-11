@@ -168,14 +168,16 @@ If you use NanoCortex or any components of this ecosystem in your research, plea
 BibTeX:
 
 ```bibtex
+
 @article{nanocortex2026,
   title   = {NanoCortex: A Unified Agentic System for Nanopore Sequencing Analysis},
-  author  = {Xia, Qini and Wang, Ziyuan and Shokoufandeh, Mina and Rouhanifard, Sara H. and Wanunu, Meni},
+  author  = {Xia, Qini and Wang, Ziyuan and Shokoufandeh, Mina and Fanari, Oleksandra and Regan, Kathryn and Rouhanifard, Sara H. and Wanunu, Meni},
   journal = {bioRxiv},
   year    = {2026},
   doi     = {10.64898/2026.05.19.726254},
   url     = {https://doi.org/10.64898/2026.05.19.726254}
 }
+
 ```
 our paper link is in: https://www.biorxiv.org/content/10.64898/2026.05.19.726254v1
 
