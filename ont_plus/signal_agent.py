@@ -43,7 +43,7 @@ signal_agent = Agent(
     --ylim_min / --ylim_max: Controls the zoom on the Y-axis (Standardized current). Most DNA signals fall between -3.0 and 3.0.
 
     ```bash
-    singularity exec -B ./ont_plus:/ont_plus ./singularity/bot.sif /opt/conda/envs/remora_env/bin/python  /ont_plus/signal_function.py --kmer_table <kmer_table> --mod_pod5 <mod_pod5> --mod_bam <mod_bam> -can_pod5 <can_pod5> -can_bam <can_bam> -save_path <save_path> -max_reads <max_reads> -ylim_min <ylim_min> -ylim_max <ylim_max>
+    singularity exec -B ./ont_plus:/ont_plus ./singularity/bot.sif /opt/conda/envs/remora_env/bin/python /ont_plus/signal_function.py --kmer_table <kmer_table> --mod_pod5 <mod_pod5> --mod_bam <mod_bam> --can_pod5 <can_pod5> --can_bam <can_bam> --chr <chr> --strand <strand> --start <start> --end <end> --save_path <save_path> --max_reads <max_reads> --ylim_min <ylim_min> --ylim_max <ylim_max>
     ```
     """,
     description = ("When you want to plot the signal of a given region, you should use this agent to plot the signal"),)
